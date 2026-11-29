@@ -1,0 +1,201 @@
+{
+ "dir": "/Users/ekanugraha/Documents/GitHub.nosync/Forklift-Control-DRL/Forklift Robot Program/uji_nyata/20261115_093640_Gudang3_sim",
+ "per_perencana": {
+  "astar": {
+   "n": 1,
+   "pasangan_tiba": 1,
+   "makespan_s": [
+    35.62538981437683
+   ],
+   "robot": {
+    "1": {
+     "n": 1,
+     "tiba": 1,
+     "rencana_ms_median": 85.65497398376465,
+     "rencana_ms_p90": 85.65497398376465,
+     "panjang_cm": [
+      455.7775366535968
+     ],
+     "ganti_arah": [
+      1
+     ],
+     "t_tempuh_s": [
+      35.62538981437683
+     ],
+     "galat_cm": [
+      3.226233338254954
+     ],
+     "galat_deg": [
+      16.797292481339525
+     ],
+     "estop": 0,
+     "t_menunggu_s": [
+      0.0
+     ],
+     "galat_awal_cm": [
+      0.0
+     ],
+     "galat_awal_deg": [
+      0.0
+     ]
+    },
+    "2": {
+     "n": 1,
+     "tiba": 1,
+     "rencana_ms_median": 27.744054794311523,
+     "rencana_ms_p90": 27.744054794311523,
+     "panjang_cm": [
+      389.0299586305151
+     ],
+     "ganti_arah": [
+      1
+     ],
+     "t_tempuh_s": [
+      27.950053930282593
+     ],
+     "galat_cm": [
+      2.9197078174761804
+     ],
+     "galat_deg": [
+      16.48093687443327
+     ],
+     "estop": 0,
+     "t_menunggu_s": [
+      0.0
+     ],
+     "galat_awal_cm": [
+      0.0
+     ],
+     "galat_awal_deg": [
+      0.0
+     ]
+    }
+   }
+  },
+  "dqfd-murni": {
+   "n": 1,
+   "pasangan_tiba": 1,
+   "makespan_s": [
+    31.177168130874634
+   ],
+   "robot": {
+    "1": {
+     "n": 1,
+     "tiba": 1,
+     "rencana_ms_median": 342.818021774292,
+     "rencana_ms_p90": 342.818021774292,
+     "panjang_cm": [
+      436.31338134751
+     ],
+     "ganti_arah": [
+      1
+     ],
+     "t_tempuh_s": [
+      31.177168130874634
+     ],
+     "galat_cm": [
+      2.9579671651081503
+     ],
+     "galat_deg": [
+      16.556604528352693
+     ],
+     "estop": 0,
+     "t_menunggu_s": [
+      0.0
+     ],
+     "galat_awal_cm": [
+      0.8118781538821591
+     ],
+     "galat_awal_deg": [
+      0.5637315483156158
+     ]
+    },
+    "2": {
+     "n": 1,
+     "tiba": 1,
+     "rencana_ms_median": 51.64694786071777,
+     "rencana_ms_p90": 51.64694786071777,
+     "panjang_cm": [
+      400.39270577991215
+     ],
+     "ganti_arah": [
+      1
+     ],
+     "t_tempuh_s": [
+      27.400914907455444
+     ],
+     "galat_cm": [
+      2.922837345614886
+     ],
+     "galat_deg": [
+      16.68497780640854
+     ],
+     "estop": 0,
+     "t_menunggu_s": [
+      0.0
+     ],
+     "galat_awal_cm": [
+      1.3239843718126687
+     ],
+     "galat_awal_deg": [
+      1.6298400402265543
+     ]
+    }
+   }
+  }
+ },
+ "rincian_rencana": {
+  "astar": {
+   "1": {
+    "n_panggilan": 1,
+    "n_pertama": 1,
+    "pertama_median_ms": {
+     "astar": 85.4664169892203,
+     "rs": 0.16270799096673727,
+     "lain": 0.02584900357760489
+    },
+    "semua_per_percobaan_ms": [
+     85.65497398376465
+    ]
+   },
+   "2": {
+    "n_panggilan": 1,
+    "n_pertama": 1,
+    "pertama_median_ms": {
+     "astar": 27.546374971279874,
+     "rs": 0.1690420031081885,
+     "lain": 0.028637819923460484
+    },
+    "semua_per_percobaan_ms": [
+     27.744054794311523
+    ]
+   }
+  },
+  "dqfd-murni": {
+   "1": {
+    "n_panggilan": 1,
+    "n_pertama": 1,
+    "pertama_median_ms": {
+     "rs": 0.10845897486433387,
+     "dqfd_jauh": 342.68329103360884,
+     "lain": 0.026271765818819404
+    },
+    "semua_per_percobaan_ms": [
+     342.818021774292
+    ]
+   },
+   "2": {
+    "n_panggilan": 1,
+    "n_pertama": 1,
+    "pertama_median_ms": {
+     "rs": 0.11412499588914216,
+     "dqfd_jauh": 51.50362499989569,
+     "lain": 0.02919786493293941
+    },
+    "semua_per_percobaan_ms": [
+     51.64694786071777
+    ]
+   }
+  }
+ }
+}
